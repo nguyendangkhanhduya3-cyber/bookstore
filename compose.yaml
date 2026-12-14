@@ -1,0 +1,21 @@
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+      MYSQL_DATABASE: bookstore
+      MYSQL_USER: lab
+      MYSQL_PASSWORD: test_local_only
+    volumes: [db:/var/lib/mysql]
+  web:
+    build: .
+    ports: ["127.0.0.1:8182:8080"]
+    depends_on: [mysql]
+    environment:
+      MYSQLHOST: mysql
+      MYSQLPORT: "3306"
+      MYSQLDATABASE: bookstore
+      MYSQLUSER: lab
+      MYSQLPASSWORD: test_local_only
+volumes:
+  db:
