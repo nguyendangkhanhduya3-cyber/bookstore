@@ -1,1 +1,1 @@
-<a href="/">BOOKSTORE</a> &nbsp; Nguyễn Đặng Khánh Duy · DH52300283 · Phiên bản 1
+<a href="/">BOOKSTORE</a> &nbsp; Nguyễn Đặng Khánh Duy · DH52300283 · Dãy 2 · Phiên bản 2
